@@ -1,5 +1,18 @@
 # CyberSec Toolkit 2025 - Enhanced Edition
 
+## Live demo
+
+**https://quantum-lock-kappa.vercel.app** — a browser build of Quantum Lock. The landing page documents all 27 modules; the **Console** (`/console`) lets you drive 13 of them as a clearly labelled client-side simulation (port scanning, DNS enumeration, SSL/TLS audit, phishing URL analysis, hash identification, password entropy, subnet maths, auth.log brute-force detection, iptables audit, GeoIP reputation, zero-day prediction, live metrics with anomaly detection) and export the collected findings as JSON or text. No real packets are sent; the Python CLI below is the real toolkit.
+
+Run the web app locally:
+
+```bash
+cd web
+npm install
+npm run dev   # http://localhost:3000
+```
+
+
 ![CyberSec Toolkit Banner](https://via.placeholder.com/800x200.png?text=CyberSec+Toolkit+2025)  
 *Submission for Project Competition 2025 by ThinkCyber*
 
